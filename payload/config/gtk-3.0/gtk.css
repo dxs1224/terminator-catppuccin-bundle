@@ -1,0 +1,97 @@
+/* ==========================================================================
+ * Terminator GTK3 Refinement — Catppuccin Mocha (Immersive Solid Edition)
+ * Scoped strictly to .terminator-terminal-window so other apps are untouched.
+ * ========================================================================== */
+
+.terminator-terminal-window {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+}
+
+/* Breathing room inside every terminal pane */
+.terminator-terminal-window vte-terminal {
+    padding: 14px 18px;
+}
+
+/* Ultra-clean 1px split-pane dividers with Mauve hover feedback */
+.terminator-terminal-window paned > separator {
+    min-width: 1px;
+    min-height: 1px;
+    background-color: #313244;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+}
+
+.terminator-terminal-window paned > separator:hover,
+.terminator-terminal-window paned > separator:active {
+    background-color: #cba6f7;
+}
+
+/* Modern seamless tab bar (visible when opening multiple tabs via Ctrl+Shift+T) */
+.terminator-terminal-window notebook,
+.terminator-terminal-window notebook > stack {
+    background-color: #1e1e2e;
+    border: none;
+    box-shadow: none;
+}
+
+.terminator-terminal-window notebook > header {
+    background-color: #11111b;
+    border: none;
+    border-bottom: 1px solid #313244;
+    padding: 0;
+    box-shadow: none;
+}
+
+.terminator-terminal-window notebook > header tabs {
+    margin: 0;
+    padding: 0;
+}
+
+.terminator-terminal-window notebook > header tab {
+    background-color: #181825;
+    color: #6c7086;
+    border: none;
+    border-right: 1px solid #313244;
+    border-radius: 0;
+    margin: 0;
+    padding: 6px 16px;
+    box-shadow: none;
+    outline: none;
+}
+
+.terminator-terminal-window notebook > header tab:hover {
+    background-color: #1e1e2e;
+    color: #bac2de;
+}
+
+.terminator-terminal-window notebook > header tab:checked {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    box-shadow: inset 0 -2px 0 #cba6f7;
+}
+
+.terminator-terminal-window notebook > header tab button {
+    min-height: 16px;
+    min-width: 16px;
+    padding: 2px;
+    margin-left: 6px;
+    border-radius: 4px;
+    color: #6c7086;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.terminator-terminal-window notebook > header tab button:hover {
+    background-color: #313244;
+    color: #f38ba8;
+}
+
+/* Search bar (Ctrl+Shift+F) harmonized with Catppuccin Mocha */
+.terminator-terminal-window .terminator-terminal-searchbar {
+    background-color: #181825;
+    border-top: 1px solid #313244;
+    padding: 4px 8px;
+}
