@@ -90,6 +90,7 @@ _ctp_prompt_cmd() {
     if [[ "${TERM:-}" == "linux" || "${TERM:-}" == "dumb" ]]; then
         PS1='\[\e[0m\]'
         (( exit_code != 0 )) && PS1+="\[\e[1;31m\][${exit_code}] \[\e[0m\]"
+        PS1+='\[\e[1;35m\]${USER:-$(id -un)}@${HOSTNAME%%.*}\[\e[0m\] '
         PS1+='\[\e[1;34m\]${_CTP_P_DIR}\[\e[0m\]'
         [[ -n "$_CTP_P_GIT" ]] && PS1+=' \[\e[1;32m\](${_CTP_P_GIT})\[\e[0m\]'
         if (( _has_ps0 )); then
@@ -101,11 +102,8 @@ _ctp_prompt_cmd() {
         return 0
     fi
 
-    # Context label: show user@host only on SSH / Docker / root
-    _CTP_P_HOST=""
-    if [[ -n "${SSH_CONNECTION:-}" || -e "/.dockerenv" || "${EUID:-1000}" -eq 0 ]]; then
-        _CTP_P_HOST="${USER:-$(id -un)}@${HOSTNAME%%.*}"
-    fi
+    # Always show user@host in a distinct color with matching font weight
+    _CTP_P_HOST="${USER:-$(id -un)}@${HOSTNAME%%.*}"
     _CTP_P_ERR="$exit_code"
 
     # BMP Nerd Font glyphs (all verified wcwidth == 1 across glibc 2.27~2.39)

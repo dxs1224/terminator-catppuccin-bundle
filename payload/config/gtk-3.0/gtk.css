@@ -3,9 +3,80 @@
  * Scoped strictly to .terminator-terminal-window so other apps are untouched.
  * ========================================================================== */
 
-.terminator-terminal-window {
+.terminator-terminal-window,
+.terminator-terminal-window > box,
+.terminator-terminal-window paned,
+.terminator-terminal-window scrolledwindow,
+.terminator-terminal-window viewport {
     background-color: #1e1e2e;
     color: #cdd6f4;
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+.terminator-terminal-window decoration,
+.terminator-terminal-window decoration:backdrop {
+    border: none;
+    border-radius: 6px 6px 0 0;
+    background-color: #1e1e2e;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.55);
+}
+
+.terminator-terminal-window.maximized decoration,
+.terminator-terminal-window.tiled decoration,
+.terminator-terminal-window.fullscreen decoration {
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* Top window titlebar (HeaderBar) styled with Catppuccin Mocha & Maple Mono NF CN */
+.terminator-terminal-window headerbar.titlebar,
+.terminator-terminal-window headerbar.titlebar:backdrop {
+    background-color: #181825;
+    background-image: none;
+    border: none;
+    border-bottom: 1px solid #313244;
+    box-shadow: none;
+    min-height: 32px;
+    padding: 0 8px;
+    color: #cdd6f4;
+}
+
+.terminator-terminal-window headerbar.titlebar .title {
+    font-family: "Maple Mono NF CN";
+    font-size: 10pt;
+    font-weight: bold;
+    color: #cdd6f4;
+    text-shadow: none;
+}
+
+.terminator-terminal-window headerbar.titlebar:backdrop .title {
+    color: #6c7086;
+}
+
+.terminator-terminal-window headerbar.titlebar button.titlebutton {
+    min-height: 22px;
+    min-width: 22px;
+    padding: 2px;
+    margin: 0 2px;
+    border-radius: 99px;
+    border: none;
+    box-shadow: none;
+    background-color: transparent;
+    background-image: none;
+    color: #bac2de;
+    -gtk-icon-shadow: none;
+}
+
+.terminator-terminal-window headerbar.titlebar button.titlebutton:hover {
+    background-color: #313244;
+    color: #cdd6f4;
+}
+
+.terminator-terminal-window headerbar.titlebar button.titlebutton.close:hover {
+    background-color: #f38ba8;
+    color: #11111b;
 }
 
 /* Breathing room inside every terminal pane */

@@ -1,23 +1,18 @@
 [global_config]
-  handle_size = 1
-  inactive_color_offset = 0.85
-  line_height = 1.08
+  handle_size = 2
   title_hide_sizetext = True
-  title_transmit_bg_color = "#cba6f7"
   title_transmit_fg_color = "#11111b"
-  title_inactive_bg_color = "#181825"
-  title_inactive_fg_color = "#6c7086"
-  title_receive_bg_color = "#89b4fa"
+  title_transmit_bg_color = "#cba6f7"
   title_receive_fg_color = "#11111b"
-  title_use_system_font = False
-  title_font = Maple Mono NF CN 10
+  title_receive_bg_color = "#89b4fa"
+  title_inactive_fg_color = "#6c7086"
+  title_inactive_bg_color = "#181825"
+  inactive_color_offset = 0.84
   enabled_plugins = LaunchpadBugURLHandler, LaunchpadCodeURLHandler, APTURLHandler, CatppuccinDarkUI
   always_split_with_profile = True
+  title_use_system_font = False
+  title_font = Maple Mono NF CN 10
 [keybindings]
-  go_up = <Alt>Up
-  go_down = <Alt>Down
-  go_left = <Alt>Left
-  go_right = <Alt>Right
   split_horiz = <Primary><Shift>o
   split_vert = <Primary><Shift>l
   switch_to_tab_1 = <Alt>1
@@ -32,54 +27,18 @@
   switch_to_tab_10 = <Alt>0
 [profiles]
   [[default]]
-    audible_bell = False
     background_color = "#1e1e2e"
     background_darkness = 1.0
-    background_type = solid
-    bold_is_bright = False
-    copy_on_selection = True
     cursor_color = "#f5e0dc"
     cursor_color_fg = False
-    cursor_shape = block
-    font = Maple Mono NF CN 12
+    font = Maple Mono NF CN 14
     foreground_color = "#cdd6f4"
-    line_height = 1.08
-    palette = "#45475a:#f38ba8:#a6e3a1:#f9e2af:#89b4fa:#f5c2e7:#94e2d5:#bac2de:#585b70:#f38ba8:#a6e3a1:#f9e2af:#89b4fa:#f5c2e7:#94e2d5:#a6adc8"
-    scrollbar_position = hidden
-    scrollback_infinite = False
-    scrollback_lines = 10000
     show_titlebar = False
+    scrollbar_position = hidden
+    scrollback_lines = 10000
+    palette = "#45475a:#f38ba8:#a6e3a1:#f9e2af:#89b4fa:#f5c2e7:#94e2d5:#bac2de:#585b70:#f38ba8:#a6e3a1:#f9e2af:#89b4fa:#f5c2e7:#94e2d5:#a6adc8"
     use_system_font = False
-  [[Catppuccin Mocha]]
-    audible_bell = False
-    background_color = "#1e1e2e"
-    background_darkness = 1.0
-    background_type = solid
-    bold_is_bright = False
     copy_on_selection = True
-    cursor_color = "#f5e0dc"
-    cursor_color_fg = False
-    cursor_shape = block
-    font = Maple Mono NF CN 12
-    foreground_color = "#cdd6f4"
-    line_height = 1.08
-    palette = "#45475a:#f38ba8:#a6e3a1:#f9e2af:#89b4fa:#f5c2e7:#94e2d5:#bac2de:#585b70:#f38ba8:#a6e3a1:#f9e2af:#89b4fa:#f5c2e7:#94e2d5:#a6adc8"
-    scrollbar_position = hidden
-    scrollback_infinite = False
-    scrollback_lines = 10000
-    show_titlebar = False
-    use_system_font = False
-  [[arcoiris]]
-    background_color = "#201f1e"
-    background_darkness = 0.9
-    cursor_color = "#f6f5f4"
-    cursor_color_fg = False
-    font = Monospace 13
-    foreground_color = "#eee4d9"
-    scrollback_lines = 10000
-    scrollback_infinite = True
-    palette = "#333333:#da2700:#12c258:#ffc656:#518bfc:#e37bd9:#63fad5:#bab2b2:#777777:#ffb9b9:#e3f6aa:#ffddaa:#b3e8f3:#cbbaf9:#bcffc7:#efefef"
-    use_system_font = False
 [layouts]
   [[default]]
     [[[window0]]]
@@ -88,4 +47,5 @@
     [[[child1]]]
       type = Terminal
       parent = window0
+      profile = default
 [plugins]
