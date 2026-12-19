@@ -1,6 +1,6 @@
-# Terminator Catppuccin Mocha 一键迁移包
+# Terminator Catppuccin Mocha 一键安装美化工具
 
-将本机的 Terminator 配色、快捷键、插件、GTK3 外观微调、`Maple Mono NF CN` 字体与纯 Bash 提示符美化完整迁移到其他 Ubuntu 电脑（支持 Ubuntu 16.04 / 18.04 / 20.04 / 22.04 / 24.04）。
+一款开箱即用的 Terminator 一键安装与 Catppuccin Mocha 美化工具，集成配色方案、快捷键、暗色标题栏插件、GTK3 样式微调、`Maple Mono NF CN` 字体与零开销纯 Bash 提示符（支持 Ubuntu 16.04 / 18.04 / 20.04 / 22.04 / 24.04）。
 
 ![Terminator Catppuccin Mocha 效果预览](assets/preview.png)
 
@@ -13,9 +13,9 @@
 
 ---
 
-## 一键部署（推荐）
+## 一键安装（推荐）
 
-在目标 Ubuntu 电脑（支持 16.04 / 18.04 / 20.04 / 22.04 / 24.04）打开终端执行：
+在 Ubuntu 终端中执行（支持 16.04 / 18.04 / 20.04 / 22.04 / 24.04）：
 
 ```bash
 wget -qO install.sh https://raw.githubusercontent.com/dxs1224/terminator-catppuccin-bundle/main/install.sh && bash install.sh
@@ -31,17 +31,8 @@ curl -fsSL https://raw.githubusercontent.com/dxs1224/terminator-catppuccin-bundl
 
 ---
 
-## 其他用法
+## 本地克隆安装
 
-### 用法二：局域网内快速分发
-
-在本机进入仓库目录运行：
-```bash
-bash serve.sh
-```
-然后在同一局域网的目标电脑执行终端打印出的命令（例如 `wget -qO install.sh http://<本机IP>:8090/install.sh && bash install.sh`）。
-
-### 用法三：本地克隆 / 离线拷贝运行
 ```bash
 git clone https://github.com/dxs1224/terminator-catppuccin-bundle.git
 cd terminator-catppuccin-bundle
@@ -51,4 +42,4 @@ bash install.sh
 ## 常用选项
 - 自动全选默认确认：`bash install.sh -y`
 - 卸载/移除注入块与插件：`bash install.sh --uninstall`
-- 修改 `payload/` 后重新打包压缩包：`bash build-bundle.sh`
+- 自定义修改 `payload/` 后重新打包压缩包：`bash build-bundle.sh`
